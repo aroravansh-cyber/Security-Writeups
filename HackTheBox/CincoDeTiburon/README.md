@@ -91,7 +91,7 @@ The capture contained 15 custom pcapng blocks (type `0x0BAD`). These are process
 
 In addition, every packet carried a custom option holding the PID of the process that sent or received it. This made it possible to attribute each network flow to a specific process.
 
-### Malicious process
+## Malicious process
 
 | Field | Observation |
 |---|---|
