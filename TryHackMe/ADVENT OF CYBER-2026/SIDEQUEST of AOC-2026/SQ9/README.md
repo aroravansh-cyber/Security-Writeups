@@ -1,4 +1,4 @@
-# SQ9: Trouble at Cypher Creek — TryHackMe Writeup
+# SQ9: Trouble at Cypher Creek — TryHackMe Writeup.
 
 ![Platform](https://img.shields.io/badge/Platform-TryHackMe-red)
 ![Category](https://img.shields.io/badge/Category-Boot2Root-blue)
